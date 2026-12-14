@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/authFragment">
+
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.example.zd7_v7_laptev.ui.AuthFragment"
+        android:label="Авторизация">
+        <action
+            android:id="@+id/action_auth_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/authFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.zd7_v7_laptev.ui.HomeFragment"
+        android:label="Колледж">
+        <action
+            android:id="@+id/action_home_to_students"
+            app:destination="@id/studentsFragment" />
+        <action
+            android:id="@+id/action_home_to_teachers"
+            app:destination="@id/teachersFragment" />
+        <action
+            android:id="@+id/action_home_to_edit"
+            app:destination="@id/studentEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentsFragment"
+        android:name="com.example.zd7_v7_laptev.ui.StudentsFragment"
+        android:label="Студенты">
+        <action
+            android:id="@+id/action_students_to_edit"
+            app:destination="@id/studentEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentEditFragment"
+        android:name="com.example.zd7_v7_laptev.ui.StudentEditFragment"
+        android:label="Карточка студента">
+        <argument
+            android:name="studentId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/teachersFragment"
+        android:name="com.example.zd7_v7_laptev.ui.TeachersFragment"
+        android:label="Преподаватели" />
+</navigation>

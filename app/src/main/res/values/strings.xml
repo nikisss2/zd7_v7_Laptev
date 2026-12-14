@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">База данных «Колледж»</string>
+
+    <string-array name="roles">
+        <item>Приемная комиссия</item>
+        <item>Преподаватель</item>
+        <item>Студент</item>
+    </string-array>
+
+    <string-array name="specialties_list">
+        <item>09.02.07</item>
+        <item>09.02.06</item>
+        <item>10.02.05</item>
+        <item>09.02.01</item>
+    </string-array>
+</resources>
